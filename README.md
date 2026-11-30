@@ -107,6 +107,7 @@ Estudio Ingeniería en Computación en la ESPOL, en Guayaquil. Me muevo entre Ja
 | **EcoTrack** | Proyecto de Estructuras de Datos (ESPOL) para gestionar residuos, vehículos y zonas. | Java, Maven | [Repositorio](https://github.com/matheoglg/Grupo_08_EcoTrack) |
 | **JuegoRSA** | Juego interactivo para cifrar y descifrar archivos y documentos con claves públicas y privadas, aplicando conceptos matemáticos de criptografía. | Python | [Repositorio](https://github.com/matheoglg/JuegoRSA) |
 | **ALT-F6 Dart (DartLens)** | Analizador léxico, sintáctico y semántico de un subconjunto de Dart, con una interfaz gráfica para ejecutar cada fase, ver tokens y errores, y guardar logs (Lenguajes de Programación, ESPOL). | Python, PLY, Tkinter, Dart | [Repositorio](https://github.com/JuanAyala619/ALT-F6_Dart) |
+| **TecniTools** | App Android para un taller técnico: gestiona clientes, técnicos, proveedores, servicios, órdenes de servicio y facturas, con reportes de ingresos (POO, ESPOL). | Java, Android Studio | [Repositorio](https://github.com/matheoglg/POO-P1-G05) |
 
 ---
 
