@@ -56,7 +56,7 @@ Estudio Ingeniería en Computación en la ESPOL, en Guayaquil. Me muevo entre Ja
       <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL">
       <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite">
     </td>
-    <td align="center"><img src="https://github.com/user-attachments/assets/dcda95c2-ef87-4d19-8895-f7b1c01ff6a9" width="160" alt="Gatito blanco y gris bailando sobre fondo negro"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/matheoglg/matheoglg/imagenes/bd_computadora.png" width="160" alt="Computadora retro en pixel art con teclado y mouse"></td>
   </tr>
   <tr>
     <td align="center">Web</td>
@@ -68,7 +68,7 @@ Estudio Ingeniería en Computación en la ESPOL, en Guayaquil. Me muevo entre Ja
       <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS">
       <img src="https://skillicons.dev/icons?i=flask" alt="Flask">
     </td>
-    <td align="center"><img src="https://github.com/user-attachments/assets/7726857b-6065-4607-8855-bcb06c7914b2" width="160" alt="Personaje de anime de cabello plateado tomando café frente a una laptop"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/matheoglg/matheoglg/imagenes/web_peluche.jpg" width="160" alt="Peluche de cabello plateado con audífonos frente a un teclado"></td>
   </tr>
   <tr>
     <td align="center">Herramientas</td>
@@ -78,7 +78,7 @@ Estudio Ingeniería en Computación en la ESPOL, en Guayaquil. Me muevo entre Ja
       <img src="https://skillicons.dev/icons?i=docker" alt="Docker">
       <img src="https://skillicons.dev/icons?i=maven" alt="Maven">
     </td>
-    <td></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/matheoglg/matheoglg/imagenes/herramientas_pixel.png" width="160" alt="Pixel art de una persona en su escritorio con una computadora retro y una taza de café"></td>
   </tr>
 </table>
 
