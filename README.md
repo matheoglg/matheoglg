@@ -9,8 +9,7 @@ class Mathias:
     lenguajes = ["Java", "Python", "C", "JavaScript", "TypeScript", "R", "Dart"]
     datos = ["MySQL", "SQLite"]
     web = ["HTML", "CSS", "React", "Flask"]
-    ia = ["scikit-learn", "pandas", "Streamlit", "Gemini"]
-    herramientas = ["Git", "Docker", "Android Studio"]
+    herramientas = ["Git", "Docker"]
     correo = "mathiasgilergomez@gmail.com"
     linkedin = "in/mathias-giler-espol"
 ```
@@ -72,19 +71,6 @@ Estudio Ingeniería en Computación en la ESPOL, en Guayaquil. Me muevo entre Ja
     <td align="center"><img src="https://github.com/user-attachments/assets/7726857b-6065-4607-8855-bcb06c7914b2" width="160" alt="Personaje de anime de cabello plateado tomando café frente a una laptop"></td>
   </tr>
   <tr>
-    <td align="center">IA y datos</td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn"><br>
-      pandas · Streamlit · Google Gemini
-    </td>
-    <td></td>
-  </tr>
-  <tr>
-    <td align="center">Móvil</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio"></td>
-    <td></td>
-  </tr>
-  <tr>
     <td align="center">Herramientas</td>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=git" alt="Git">
@@ -107,7 +93,7 @@ Estudio Ingeniería en Computación en la ESPOL, en Guayaquil. Me muevo entre Ja
 | **EcoTrack** | Proyecto de Estructuras de Datos (ESPOL) para gestionar residuos, vehículos y zonas. | Java, Maven | [Repositorio](https://github.com/matheoglg/Grupo_08_EcoTrack) |
 | **JuegoRSA** | Juego interactivo para cifrar y descifrar archivos y documentos con claves públicas y privadas, aplicando conceptos matemáticos de criptografía. | Python | [Repositorio](https://github.com/matheoglg/JuegoRSA) |
 | **ALT-F6 Dart (DartLens)** | Analizador léxico, sintáctico y semántico de un subconjunto de Dart, con una interfaz gráfica para ejecutar cada fase, ver tokens y errores, y guardar logs (Lenguajes de Programación, ESPOL). | Python, PLY, Tkinter, Dart | [Repositorio](https://github.com/JuanAyala619/ALT-F6_Dart) |
-| **TecniTools** | App Android para un taller técnico: gestiona clientes, técnicos, proveedores, servicios, órdenes de servicio y facturas, con reportes de ingresos (POO, ESPOL). | Java, Android Studio | [Repositorio](https://github.com/matheoglg/POO-P1-G05) |
+| **TecniTools** | App Android para un taller técnico: gestiona clientes, técnicos, proveedores, servicios, órdenes de servicio y facturas, con reportes de ingresos (POO, ESPOL). | Java | [Repositorio](https://github.com/matheoglg/POO-P1-G05) |
 
 ---
 
