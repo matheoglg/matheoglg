@@ -46,12 +46,17 @@ Estudio Ingeniería en Computación en la ESPOL, en Guayaquil. Me muevo entre Ja
       <img src="https://skillicons.dev/icons?i=c" alt="C">
       <img src="https://skillicons.dev/icons?i=js" alt="JavaScript">
       <img src="https://skillicons.dev/icons?i=r" alt="R">
+      <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript">
+      <img src="https://skillicons.dev/icons?i=dart" alt="Dart">
     </td>
     <td align="center"><img src="https://github.com/user-attachments/assets/9a856e3e-3439-4a13-9867-0e2b66f743dc" width="160" alt="Personaje de anime de cabello plateado sosteniendo un libro de Python"></td>
   </tr>
   <tr>
     <td align="center">Bases de datos</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL">
+      <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite">
+    </td>
     <td align="center"><img src="https://github.com/user-attachments/assets/dcda95c2-ef87-4d19-8895-f7b1c01ff6a9" width="160" alt="Gatito blanco y gris bailando sobre fondo negro"></td>
   </tr>
   <tr>
@@ -59,8 +64,35 @@ Estudio Ingeniería en Computación en la ESPOL, en Guayaquil. Me muevo entre Ja
     <td align="center">
       <img src="https://skillicons.dev/icons?i=html" alt="HTML">
       <img src="https://skillicons.dev/icons?i=css" alt="CSS">
+      <img src="https://skillicons.dev/icons?i=react" alt="React">
+      <img src="https://skillicons.dev/icons?i=vite" alt="Vite">
+      <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS">
+      <img src="https://skillicons.dev/icons?i=flask" alt="Flask">
     </td>
     <td align="center"><img src="https://github.com/user-attachments/assets/7726857b-6065-4607-8855-bcb06c7914b2" width="160" alt="Personaje de anime de cabello plateado tomando café frente a una laptop"></td>
+  </tr>
+  <tr>
+    <td align="center">IA y datos</td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn"><br>
+      pandas · Streamlit · Google Gemini
+    </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td align="center">Móvil</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio"></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td align="center">Herramientas</td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=git" alt="Git">
+      <img src="https://skillicons.dev/icons?i=github" alt="GitHub">
+      <img src="https://skillicons.dev/icons?i=docker" alt="Docker">
+      <img src="https://skillicons.dev/icons?i=maven" alt="Maven">
+    </td>
+    <td></td>
   </tr>
 </table>
 
