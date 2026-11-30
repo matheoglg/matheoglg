@@ -6,9 +6,11 @@ class Mathias:
     usuario = "matheoglg"
     estudia = "Ing. en Computación · ESPOL"
     ubicacion = "Guayaquil, Ecuador"
-    lenguajes = ["Java", "Python", "C", "JavaScript", "R"]
-    datos = ["MySQL"]
-    web = ["HTML", "CSS"]
+    lenguajes = ["Java", "Python", "C", "JavaScript", "TypeScript", "R", "Dart"]
+    datos = ["MySQL", "SQLite"]
+    web = ["HTML", "CSS", "React", "Flask"]
+    ia = ["scikit-learn", "pandas", "Streamlit", "Gemini"]
+    herramientas = ["Git", "Docker", "Android Studio"]
     correo = "mathiasgilergomez@gmail.com"
     linkedin = "in/mathias-giler-espol"
 ```
