@@ -18,7 +18,7 @@ class Mathias:
 
 ## 👋 Sobre mí
 
-Estudio Ingeniería en Computación en la ESPOL, en Guayaquil. Me muevo entre Java, para estructuras de datos, programación orientada a objetos y apps Android, y Python, para proyectos de hackatón con IA aplicada a salud y seguros y para herramientas como analizadores de lenguajes.
+Estudio Ingeniería en Computación en la ESPOL, en Guayaquil. Me muevo entre Java, para estructuras de datos, programación orientada a objetos y apps Android, y Python, para proyectos de hackatón con IA aplicada a problemas reales y para herramientas como analizadores de lenguajes.
 
 **Áreas de interés**
 
